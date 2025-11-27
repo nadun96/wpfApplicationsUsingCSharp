@@ -1,0 +1,50 @@
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.sourcelink.json
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\FontAwesome.WPF.dll
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\App.baml
+D:\Current\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\bin\Debug\net8.0-windows\FontAwesome.WPF.dll
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\App.baml
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.sourcelink.json
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+D:\Online Course Resources\Udemy\C# Masterclass\13 wpf\converter\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll

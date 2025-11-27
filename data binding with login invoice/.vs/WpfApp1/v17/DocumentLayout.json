@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|d:\\current\\c# masterclass\\13 wpf\\wpf1\\wpfapplication2\\wpfapp1\\invoiceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|solutionrelative:invoiceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|d:\\current\\c# masterclass\\13 wpf\\wpf1\\wpfapplication2\\wpfapp1\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|solutionrelative:loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|d:\\current\\c# masterclass\\13 wpf\\wpf1\\wpfapplication2\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|d:\\current\\c# masterclass\\13 wpf\\wpf1\\wpfapplication2\\wpfapp1\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|solutionrelative:loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|d:\\current\\c# masterclass\\13 wpf\\wpf1\\wpfapplication2\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85245238-DB6D-4657-BAD7-1C56D3A5359E}|WpfApp1.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceView.xaml",
+              "DocumentMoniker": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\InvoiceView.xaml",
+              "RelativeDocumentMoniker": "InvoiceView.xaml",
+              "ToolTip": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\InvoiceView.xaml",
+              "RelativeToolTip": "InvoiceView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T18:37:03.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "LoginView.xaml.cs",
+              "ToolTip": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\LoginView.xaml.cs",
+              "RelativeToolTip": "LoginView.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:31:04.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\LoginView.xaml",
+              "RelativeDocumentMoniker": "LoginView.xaml",
+              "ToolTip": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\LoginView.xaml",
+              "RelativeToolTip": "LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T17:56:30.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T17:52:38.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Current\\C# Masterclass\\13 wpf\\wpf1\\WpfApplication2\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:52:37.792Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
